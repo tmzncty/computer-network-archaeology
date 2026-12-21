@@ -39,7 +39,9 @@ The 2026-09-08 BBN 1822/IMPSYS batch creates no new artifact and attaches eviden
 
 The kernel, RFC, veth and userspace ranges above are incorporated together. The userspace ID migration in PR #21 resolved the earlier RFC collision; its commit-qualified historical mappings remain in `data/batches/2026-09-05-iproute2-ip-netns-first-tagged-release.md` and are not current ID aliases.
 
-**Next unreserved source ID: `SRC-0289`**, subject to merge-time union verification.
+- `SRC-0289..0294` — already reserved in the flat source ledger by the hollow-core fibre integration; `SRC-0295..0297` — IEN 183, IEN 191 and RFC 878, flat-ledger evidence.
+
+**Next unreserved source ID: `SRC-0298`**, subject to merge-time union verification.
 
 ### Lineages
 
@@ -52,7 +54,9 @@ The kernel, RFC, veth and userspace ranges above are incorporated together. The 
 
 The 2026-09-08 BBN 1822/IMPSYS batch creates no lineage edge because co-publication, cross-reference and chronology do not establish causal/descent lineage.
 
-**Next unreserved lineage ID: `LIN-0201`**, subject to merge-time verification.
+- `LIN-0201..0202` — IEN 183 extract provenance and explicit RFC 878 design rationale, flat-ledger edges.
+
+**Next unreserved lineage ID: `LIN-0203`**, subject to merge-time verification.
 
 ## Persistent task authority
 
