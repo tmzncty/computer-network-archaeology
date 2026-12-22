@@ -29,3 +29,6 @@
 ## Boundaries and follow-up
 
 The 1981 proposal does not establish an operational logical-address database, particular IMP hardware/software build, or a deployment date. The 1983 specification cannot establish that either complete internal update design or cache was implemented. No lineage to DNS, IP anycast, or later identifier/locator protocols is asserted. See [1822L/C/30 evidence](1822l-rfc851-c30-logical-addressing.md) for the separate hardware constraint and [1980 routing outage](rfc789-1980-routing-outage.md) for the separate operational evidence. Retrieve Report 4473 vol. 1 pp. 55–107, C/30 IMP code and NCC/NOC rollout or mapping-table records; compare IEN 191 references [7]–[9] before making wider naming-history claims.
+
+
+**2026-12-22 follow-up:** the parent report has now been identified as ADA092065 and selected passages recovered in hosted OCR. See [BBN 4473 parent-report study](bbn4473-parent-logical-addressing.md) for the dual-network scope, specific concluding paragraph absent in the accessible IEN text, and NCC table-maintenance proposal. Statements above about unavailable parent text describe the 2026-12-19 research state; scan verification is still outstanding.

@@ -41,7 +41,9 @@ The kernel, RFC, veth and userspace ranges above are incorporated together. The 
 
 - `SRC-0289..0294` — already reserved in the flat source ledger by the hollow-core fibre integration; `SRC-0295..0297` — IEN 183, IEN 191 and RFC 878, flat-ledger evidence.
 
-**Next unreserved source ID: `SRC-0298`**, subject to merge-time union verification.
+- `SRC-0298` — BBN Report 4473 vol. I (ADA092065), parent-report OCR evidence; page images still pending.
+
+**Next unreserved source ID: `SRC-0299`**, subject to merge-time union verification.
 
 ### Lineages
 
