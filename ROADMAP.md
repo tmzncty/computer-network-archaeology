@@ -277,6 +277,7 @@ Checkboxes mean **coverage status**, not historical importance.
 
 ### Online services / dial-up worlds
 - [ ] bulletin board systems
+- [~] [Janis in Prypiat](docs/operations/prypiat-janis-olmi.md) — laboratory UUCP, online access and FidoNet evidence, 1997–2000
 - [ ] FidoNet
 - [ ] CompuServe
 - [ ] The Source

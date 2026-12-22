@@ -1,0 +1,27 @@
+{
+  "id": "ART-0256",
+  "canonical_name": "ged-chsw.zip",
+  "kind": "software",
+  "manufacturer_or_body": [
+    "Andrew Porokhnyak"
+  ],
+  "networks_or_families": [
+    "GoldED / FidoNet"
+  ],
+  "roles": [
+    "Character translation modules"
+  ],
+  "research_state": "started",
+  "certainty": "confirmed",
+  "sources": [
+    {
+      "source_id": "SRC-0303",
+      "supports": [
+        "The author announces ged-chsw.zip and lists six .chs files."
+      ],
+      "locator": "Embedded README, Files included and text below mirror URLs"
+    }
+  ],
+  "notes": "Announcement only. Recover original package separately from ged-chsu.zip.",
+  "last_reviewed": "2026-12-22"
+}

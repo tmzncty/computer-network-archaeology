@@ -362,6 +362,8 @@ Cisco and other routers market multiprotocol capability because customers actual
 
 The Internet does not conquer an empty landscape.
 
+At the RADEK laboratory in Prypiat, a [December 1997 drawing](https://egorfine.com/ru/articles/chernobyl/schema.gif) assigns UUCP mail and online Internet access to different machines. The [April 1998 interview](https://egorfine.com/ru/articles/chernobyl/) dates a dedicated line separately. See the [Janis reconstruction](operations/prypiat-janis-olmi.md).
+
 ## 23. NAT and private addressing emerge from scaling pressure
 
 As IPv4 address scarcity and security/administrative practices change, private addressing and Network Address Translation become increasingly common.

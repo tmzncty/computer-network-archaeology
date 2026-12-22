@@ -95,6 +95,10 @@ It also documents IP-over-X.25 as a deployed architectural overlap rather than r
 
 The next excavation should split the UUCP wire protocols and news release trees into version-level records.
 
+## Janis in Prypiat
+
+[Mail before the dedicated line](operations/prypiat-janis-olmi.md) follows a 1997 laboratory LAN drawing into a 1998 operator interview and FidoNet messages. Compare the UUCP mail host with the online workstation, then trace one node number across changing location labels.
+
 ## Internet gateway → router
 
 - [`internetworking/bbn-gateway-to-router.md`](internetworking/bbn-gateway-to-router.md)  

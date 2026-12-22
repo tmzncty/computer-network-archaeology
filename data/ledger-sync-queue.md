@@ -21,7 +21,9 @@ Recent ranges include:
 
 The 2026-09-08 BBN 1822/IMPSYS batch creates no new artifact and attaches evidence to existing `ART-0006`/`ART-0008`.
 
-**Next unreserved artifact ID: `ART-0251`**, subject to merge-time verification.
+- `ART-0251..0256` — Janis, Brian, Jim, am241, VROOOM and the GoldED conversion package announcement.
+
+**Next unreserved artifact ID: `ART-0257`**, subject to merge-time verification.
 
 ### Sources
 
@@ -43,7 +45,9 @@ The kernel, RFC, veth and userspace ranges above are incorporated together. The 
 
 - `SRC-0298` — BBN Report 4473 vol. I (ADA092065), parent-report OCR evidence; page images still pending.
 
-**Next unreserved source ID: `SRC-0299`**, subject to merge-time union verification.
+- `SRC-0299..0313` — Prypiat LAN map, reporting, correspondence, encoding tables and follow-up leads. Structured sources 0299, 0300, 0301, 0303 and 0304. Other entries remain in the flat ledger.
+
+**Next unreserved source ID: `SRC-0314`**, subject to merge-time union verification.
 
 ### Lineages
 
@@ -58,7 +62,9 @@ The 2026-09-08 BBN 1822/IMPSYS batch creates no lineage edge because co-publicat
 
 - `LIN-0201..0202` — IEN 183 extract provenance and explicit RFC 878 design rationale, flat-ledger edges.
 
-**Next unreserved lineage ID: `LIN-0203`**, subject to merge-time verification.
+- `LIN-0203` — Janis UUCP mail and online access coexist in the 1997 drawing.
+
+**Next unreserved lineage ID: `LIN-0204`**, subject to merge-time verification.
 
 ## Persistent task authority
 
@@ -88,6 +94,8 @@ Latest additions:
 - `docs/routing/linux-network-namespace-core-merge-series.md`
 - `docs/routing/iproute2-ip-netns-first-tagged-release.md`
 - `docs/arpanet/bbn-1822-impsys-2514-timeout-distinction.md`
+
+- [Janis in Prypiat](../docs/operations/prypiat-janis-olmi.md) and the [equipment inventory](prypiat-janis-1997-12-31.csv).
 
 ## Flat-ledger merge checklist
 

@@ -1,0 +1,34 @@
+{
+  "id": "ART-0252",
+  "canonical_name": "Brian",
+  "kind": "host",
+  "manufacturer_or_body": [
+    "OLMI"
+  ],
+  "networks_or_families": [
+    "Janis"
+  ],
+  "roles": [
+    "UUCP mail server"
+  ],
+  "research_state": "started",
+  "certainty": "confirmed",
+  "sources": [
+    {
+      "source_id": "SRC-0299",
+      "supports": [
+        "Brian is labelled as a mail server with a UUCP e-mail callout."
+      ],
+      "locator": "ЛВД-1 bottom row between Eric and Jim"
+    },
+    {
+      "source_id": "SRC-0301",
+      "supports": [
+        "The postmaster signature contains the host name brian.olmi.kiev.ua."
+      ],
+      "locator": "Second post, Origin line"
+    }
+  ],
+  "notes": "Later brian.olmi.kiev.ua signature. UUCP peer and bearer unknown.",
+  "last_reviewed": "2026-12-22"
+}
