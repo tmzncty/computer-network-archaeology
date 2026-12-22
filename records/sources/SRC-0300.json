@@ -1,0 +1,62 @@
+{
+  "id": "SRC-0300",
+  "source_type": "interview",
+  "title": "Зона повышенной плотности информационных технологий",
+  "authors_or_bodies": [
+    "Егор Егоров (Egor Egorov)"
+  ],
+  "date": {
+    "value": "1998-04-26",
+    "precision": "day",
+    "certainty": "confirmed",
+    "notes": "Date displayed on the author archive"
+  },
+  "topics": [
+    "RADEK",
+    "InfoCenter",
+    "Janis",
+    "FidoNet"
+  ],
+  "artifact_ids": [
+    "ART-0251",
+    "ART-0254",
+    "ART-0255"
+  ],
+  "access": {
+    "availability": "open",
+    "canonical_url": "https://egorfine.com/ru/articles/chernobyl/",
+    "accessed_on": "2026-12-22"
+  },
+  "rights_status": "unknown",
+  "redistribution_notes": "Link only. No source file mirrored.",
+  "evidence_grade": "primary-contemporary",
+  "research_state": "mined",
+  "claims_extracted": [
+    {
+      "claim": "The report names Janis and records 21 stations under the interviewee's care.",
+      "locator": "Porokhnyak opening answer and the paragraph naming Alice and Chris",
+      "certainty": "confirmed",
+      "artifact_ids": [
+        "ART-0251"
+      ]
+    },
+    {
+      "claim": "Egorov identifies the RADEK server as am241 and prints its web address.",
+      "locator": "Paragraph immediately after am241.jpg",
+      "certainty": "confirmed",
+      "artifact_ids": [
+        "ART-0254"
+      ]
+    },
+    {
+      "claim": "The reporter associates 2:463/327 with the laboratory server.",
+      "locator": "Same paragraph, sentence mentioning Fidonet",
+      "certainty": "confirmed",
+      "artifact_ids": [
+        "ART-0255"
+      ]
+    }
+  ],
+  "notes": "Author archive date. Porokhnyak interview and following paragraph. Printed rate unit unresolved. See also am241.jpg and SRC-0299.",
+  "last_reviewed": "2026-12-22"
+}

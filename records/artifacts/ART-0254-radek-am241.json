@@ -1,0 +1,27 @@
+{
+  "id": "ART-0254",
+  "canonical_name": "am241",
+  "kind": "host",
+  "manufacturer_or_body": [
+    "RADEK"
+  ],
+  "networks_or_families": [
+    "Prypiat"
+  ],
+  "roles": [
+    "Laboratory server with a web address"
+  ],
+  "research_state": "started",
+  "certainty": "confirmed",
+  "sources": [
+    {
+      "source_id": "SRC-0300",
+      "supports": [
+        "Egorov identifies the RADEK server as am241 and prints its web address."
+      ],
+      "locator": "Paragraph immediately after am241.jpg"
+    }
+  ],
+  "notes": "No hardware or DNS equivalence to Brian or Jim assumed.",
+  "last_reviewed": "2026-12-22"
+}

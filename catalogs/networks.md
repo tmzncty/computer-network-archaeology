@@ -87,6 +87,7 @@ The point is to avoid losing obscure names while deeper excavation proceeds.
 | RedIRIS | 1980s/1990s– | Spanish research/academic networking | seed |
 | ACOnet | 1990s– | Austrian academic network | seed |
 | GARR | 1980s/1990s– | Italian research/education networking | seed |
+| [Janis, Prypiat](../docs/operations/prypiat-janis-olmi.md) | 1997–98 snapshots | RADEK laboratory LAN, UUCP mail, online access and the Chornobyl InfoCenter link | started |
 
 ## NSFNET-associated US regional networks
 

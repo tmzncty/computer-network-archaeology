@@ -308,6 +308,12 @@ The archive continues where necessary to explain the disappearance or transforma
 
 But the main archaeological emphasis remains on the period in which networking concepts and hardware were still visibly diverse enough that today's abstractions had not yet hidden their ancestry.
 
+### 1997–2000 · Prypiat laboratory network
+
+- **1997-12-31 · diagram date** — [SRC-0299](https://egorfine.com/ru/articles/chernobyl/schema.gif) depicts separate UUCP mail and online Internet hosts on Janis.
+- **1998-04 · field observation** — [SRC-0300](https://egorfine.com/ru/articles/chernobyl/) reports a recent dedicated line and much older use of email.
+- **1999-09-01 and 2000-02-01 · embedded message dates** — [SRC-0303](https://groups.google.com/g/fido7.ru.golded/c/WdjBs1zCHFM) and [SRC-0304](https://groups.google.com/g/fido7.ru.echoprocessors/c/067psMCR_Ac) preserve Pripyat and Kyiv labels for the same FidoNet address. The forwards are dated 3 September and 2 February respectively. [Case and source limits](../docs/operations/prypiat-janis-olmi.md).
+
 ## Timeline discipline
 
 Never add a date here merely because it appears in a modern unsourced timeline. A future machine-readable version should tag each event as:

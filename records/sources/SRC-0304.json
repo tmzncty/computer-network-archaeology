@@ -1,0 +1,43 @@
+{
+  "id": "SRC-0304",
+  "source_type": "correspondence",
+  "title": "charset",
+  "authors_or_bodies": [
+    "Andrew Porokhnyak / forwarded by Vitaliy Lovky"
+  ],
+  "date": {
+    "value": "2000-02-01",
+    "precision": "day",
+    "certainty": "confirmed",
+    "notes": "Embedded netmail date"
+  },
+  "topics": [
+    "FidoNet",
+    "Kyiv",
+    "GoldED"
+  ],
+  "artifact_ids": [
+    "ART-0255"
+  ],
+  "access": {
+    "availability": "open",
+    "canonical_url": "https://groups.google.com/g/fido7.ru.echoprocessors/c/067psMCR_Ac",
+    "accessed_on": "2026-12-22"
+  },
+  "rights_status": "unknown",
+  "redistribution_notes": "Link only. No source file mirrored.",
+  "evidence_grade": "primary-contemporary",
+  "research_state": "mined",
+  "claims_extracted": [
+    {
+      "claim": "The forwarded message gives Kyiv alongside the same node number.",
+      "locator": "Inner netmail, Origin below GoldED/LNX 3.0.1",
+      "certainty": "confirmed",
+      "artifact_ids": [
+        "ART-0255"
+      ]
+    }
+  ],
+  "notes": "Embedded netmail dated 1 Feb. Forward 2 Feb. Readable tearline and Origin despite mojibake. Location label only.",
+  "last_reviewed": "2026-12-22"
+}

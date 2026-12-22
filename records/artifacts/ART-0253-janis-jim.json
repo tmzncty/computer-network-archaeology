@@ -1,0 +1,27 @@
+{
+  "id": "ART-0253",
+  "canonical_name": "Jim",
+  "kind": "host",
+  "manufacturer_or_body": [
+    "OLMI"
+  ],
+  "networks_or_families": [
+    "Janis"
+  ],
+  "roles": [
+    "LAN administration and online Internet access"
+  ],
+  "research_state": "started",
+  "certainty": "confirmed",
+  "sources": [
+    {
+      "source_id": "SRC-0299",
+      "supports": [
+        "Jim has LAN administration and online Internet labels."
+      ],
+      "locator": "ЛВД-1 bottom row between Brian and Alice"
+    }
+  ],
+  "notes": "No evidence here for a particular access protocol or continuous connection.",
+  "last_reviewed": "2026-12-22"
+}

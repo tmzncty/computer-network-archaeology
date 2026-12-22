@@ -1,0 +1,34 @@
+{
+  "id": "ART-0251",
+  "canonical_name": "Janis",
+  "kind": "network",
+  "manufacturer_or_body": [
+    "OLMI / RADEK"
+  ],
+  "networks_or_families": [
+    "Prypiat"
+  ],
+  "roles": [
+    "Laboratory LAN across two buildings"
+  ],
+  "research_state": "started",
+  "certainty": "confirmed",
+  "sources": [
+    {
+      "source_id": "SRC-0299",
+      "supports": [
+        "The drawing places Janis across ЛВД-1 and ЛВД-2 with an overhead line and an Active Hub."
+      ],
+      "locator": "Title, building boundary and left side of lower panel"
+    },
+    {
+      "source_id": "SRC-0300",
+      "supports": [
+        "The report names Janis and records 21 stations under the interviewee's care."
+      ],
+      "locator": "Porokhnyak opening answer and the paragraph naming Alice and Chris"
+    }
+  ],
+  "notes": "23 named computers drawn. Compare the later scope of 21 serviced stations.",
+  "last_reviewed": "2026-12-22"
+}

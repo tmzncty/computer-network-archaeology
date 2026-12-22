@@ -1,0 +1,62 @@
+{
+  "id": "SRC-0299",
+  "source_type": "network-map",
+  "title": "Схема ЛВС “Janis”",
+  "authors_or_bodies": [
+    "ЛИТО ОЛМИ (drawing label)"
+  ],
+  "date": {
+    "value": "1997-12-31",
+    "precision": "day",
+    "certainty": "confirmed",
+    "notes": "Date printed on diagram"
+  },
+  "topics": [
+    "Janis",
+    "UUCP",
+    "OLMI",
+    "Prypiat"
+  ],
+  "artifact_ids": [
+    "ART-0251",
+    "ART-0252",
+    "ART-0253"
+  ],
+  "access": {
+    "availability": "open",
+    "canonical_url": "https://egorfine.com/ru/articles/chernobyl/schema.gif",
+    "accessed_on": "2026-12-22"
+  },
+  "rights_status": "unknown",
+  "redistribution_notes": "Link only. No source file mirrored.",
+  "evidence_grade": "primary-contemporary",
+  "research_state": "mined",
+  "claims_extracted": [
+    {
+      "claim": "The drawing places Janis across ЛВД-1 and ЛВД-2 with an overhead line and an Active Hub.",
+      "locator": "Title, building boundary and left side of lower panel",
+      "certainty": "confirmed",
+      "artifact_ids": [
+        "ART-0251"
+      ]
+    },
+    {
+      "claim": "Brian is labelled as a mail server with a UUCP e-mail callout.",
+      "locator": "ЛВД-1 bottom row between Eric and Jim",
+      "certainty": "confirmed",
+      "artifact_ids": [
+        "ART-0252"
+      ]
+    },
+    {
+      "claim": "Jim has LAN administration and online Internet labels.",
+      "locator": "ЛВД-1 bottom row between Brian and Alice",
+      "certainty": "confirmed",
+      "artifact_ids": [
+        "ART-0253"
+      ]
+    }
+  ],
+  "notes": "Drawing date at upper right. Brian and Jim callouts and lower Active Hub traced visually. Reproduced with SRC-0300.",
+  "last_reviewed": "2026-12-22"
+}

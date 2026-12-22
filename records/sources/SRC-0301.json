@@ -1,0 +1,53 @@
+{
+  "id": "SRC-0301",
+  "source_type": "correspondence",
+  "title": "Курсы",
+  "authors_or_bodies": [
+    "Andrew Porokhnyak"
+  ],
+  "date": {
+    "value": "1998-10-08",
+    "precision": "day",
+    "certainty": "confirmed",
+    "notes": "Displayed thread date"
+  },
+  "topics": [
+    "OLMI",
+    "postmaster",
+    "Brian",
+    "FidoNet"
+  ],
+  "artifact_ids": [
+    "ART-0252",
+    "ART-0255"
+  ],
+  "access": {
+    "availability": "open",
+    "canonical_url": "https://groups.google.com/g/kiev.netters/c/m7OfT-5WSug",
+    "accessed_on": "2026-12-22"
+  },
+  "rights_status": "unknown",
+  "redistribution_notes": "Link only. No source file mirrored.",
+  "evidence_grade": "primary-contemporary",
+  "research_state": "mined",
+  "claims_extracted": [
+    {
+      "claim": "The postmaster signature contains the host name brian.olmi.kiev.ua.",
+      "locator": "Second post, Origin line",
+      "certainty": "confirmed",
+      "artifact_ids": [
+        "ART-0252"
+      ]
+    },
+    {
+      "claim": "The same signature gives the FidoNet address 2:463/327.",
+      "locator": "Second post, postmaster line",
+      "certainty": "confirmed",
+      "artifact_ids": [
+        "ART-0255"
+      ]
+    }
+  ],
+  "notes": "Second message signature pairs brian.olmi.kiev.ua and 2:463/327. No transport headers inferred.",
+  "last_reviewed": "2026-12-22"
+}

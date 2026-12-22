@@ -1,0 +1,35 @@
+{
+  "id": "LIN-0203",
+  "from": {
+    "artifact_id": "ART-0252",
+    "name": "Brian"
+  },
+  "to": {
+    "artifact_id": "ART-0253",
+    "name": "Jim"
+  },
+  "relation": "coexisted-with",
+  "scope": [
+    "application",
+    "operations"
+  ],
+  "property": "Separate UUCP mail and online Internet roles drawn on the same LAN",
+  "date_or_range": {
+    "value": "1997-12-31",
+    "precision": "day",
+    "notes": "Date on the diagram."
+  },
+  "certainty": "confirmed",
+  "directness": "documented-design",
+  "sources": [
+    {
+      "source_ref": "SRC-0299",
+      "locator": "ЛВД-1 lower row, paired callouts at Brian and Jim",
+      "supports": "Two named machines with different communications roles in the same drawing."
+    }
+  ],
+  "negative_claims": [
+    "This drawing cannot establish simultaneous traffic, separate circuits, gatewaying or a migration between these hosts."
+  ],
+  "last_reviewed": "2026-12-22"
+}
