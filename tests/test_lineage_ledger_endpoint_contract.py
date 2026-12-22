@@ -271,7 +271,7 @@ class LineageLedgerEndpointContractTests(unittest.TestCase):
             errors,
         )
 
-    def test_current_ledger_has_86_valid_edges_and_46_endpoint_refs(self) -> None:
+    def test_current_ledger_has_87_valid_edges_and_48_endpoint_refs(self) -> None:
         group = GROUP_BY_NAME["lineage"]
         errors: list[str] = []
         references: list[LedgerReference] = []
@@ -285,9 +285,13 @@ class LineageLedgerEndpointContractTests(unittest.TestCase):
         report = validate_repository(REPOSITORY_ROOT)
 
         self.assertEqual([], errors)
-        self.assertEqual(86, len(ledger_ids))
-        self.assertEqual(46, len(references))
-        self.assertEqual(86, report.ledger_counts["lineage"])
+        self.assertEqual(87, len(ledger_ids))
+        self.assertEqual(48, len(references))
+        self.assertIn("LIN-0203", ledger_ids)
+        endpoints = {(ref.column, ref.target_id) for ref in references}
+        self.assertIn(("from_artifact_id", "ART-0252"), endpoints)
+        self.assertIn(("to_artifact_id", "ART-0253"), endpoints)
+        self.assertEqual(87, report.ledger_counts["lineage"])
         self.assertEqual([], report.errors, "\n".join(report.errors))
 
 
