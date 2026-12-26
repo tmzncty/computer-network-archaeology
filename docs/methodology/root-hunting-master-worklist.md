@@ -118,6 +118,8 @@ Status vocabulary:
 
 - [~] IEN 183 logical addressing design and IEN 191 contemporary critique. **Completed:** primary texts, date distinction from BBN Report 4473, authorization/effectiveness and update alternatives, explicit RFC 878 rationale citation; see [research note](../arpanet/ien183-logical-addressing-debate.md). **Parent report now located:** [BBN 4473 vol. I / ADA092065](../arpanet/bbn4473-parent-logical-addressing.md), selected passages of ch. 2 recovered via hosted OCR; scope includes AUTODIN II SIP and ARPANET 1822, with detailed protocol design deferred. **Still missing:** scan-level concordance for Report 4473 and IEN originals, complete chapter diff, C/30 source and operational mapping records, earlier naming work cited by IEN 191, and Western Union SIP Technical Note 78-07.2 (bibliographic lead only).
 
+- [~] [AUTODIN II TCP revision 3 and early-TCP branch](../arpanet/autodin-ii-tcp-revision3.md): scan-checked Western Union document revisions and SIP boundary, explicit early-TCP ancestry in IEN 152, and DTI PDP-11 implementation/test report in IEN 98. Still missing exact SRI parent edition, original SIP specification, DTI manual and site acceptance/upgrade evidence.
+
 ## Prypiat and Chornobyl
 
 - [~] [Janis, OLMI and node 2:463/327](../operations/prypiat-janis-olmi.md). The 1997 drawing, 1998 interviews and operator signatures are linked. Seek the UUCP peer and schedule, a service inventory distinguishing Brian, Jim and am241, and the print edition plus line records for the disputed rate.
