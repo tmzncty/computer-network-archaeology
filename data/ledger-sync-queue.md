@@ -23,7 +23,9 @@ The 2026-09-08 BBN 1822/IMPSYS batch creates no new artifact and attaches eviden
 
 - `ART-0251..0256` — Janis, Brian, Jim, am241, VROOOM and the GoldED conversion package announcement.
 
-**Next unreserved artifact ID: `ART-0257`**, subject to merge-time verification.
+- `ART-0257..0258` — AUTODIN II Western Union TCP specification and DTI INFE TCP implementation (flat ledger).
+
+**Next unreserved artifact ID: `ART-0259`**, subject to merge-time verification.
 
 ### Sources
 
@@ -47,7 +49,9 @@ The kernel, RFC, veth and userspace ranges above are incorporated together. The 
 
 - `SRC-0299..0313` — Prypiat LAN map, reporting, correspondence, encoding tables and follow-up leads. Structured sources 0299, 0300, 0301, 0303 and 0304. Other entries remain in the flat ledger.
 
-**Next unreserved source ID: `SRC-0314`**, subject to merge-time union verification.
+- `SRC-0314..0317` — AUTODIN II TCP scan, IEN 152 policy, IEN 98 implementation status, GAO termination protest (flat ledger).
+
+**Next unreserved source ID: `SRC-0318`**, subject to merge-time union verification.
 
 ### Lineages
 
@@ -64,7 +68,9 @@ The 2026-09-08 BBN 1822/IMPSYS batch creates no lineage edge because co-publicat
 
 - `LIN-0203` — Janis UUCP mail and online access coexist in the 1997 drawing.
 
-**Next unreserved lineage ID: `LIN-0204`**, subject to merge-time verification.
+- `LIN-0204..0207` — early TCP ancestry and three Western Union document revision edges (flat ledger).
+
+**Next unreserved lineage ID: `LIN-0208`**, subject to merge-time verification.
 
 ## Persistent task authority
 
