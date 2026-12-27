@@ -222,3 +222,7 @@ This repository is deliberately explicit that a large language model is performi
 Repository steward: [tmzncty](https://github.com/tmzncty).
 
 See [`AUTHORSHIP.md`](AUTHORSHIP.md) for the full disclosure.
+
+## Linux IPv4 route lookup
+
+[What changed between Linux 3.5 and 3.6?](docs/routing/linux-ipv4-route-cache-removal.md) The global route hash disappeared. The study traces which lookup results could still be reused at FIB nexthops and distinguishes them from destination-specific exceptions.
