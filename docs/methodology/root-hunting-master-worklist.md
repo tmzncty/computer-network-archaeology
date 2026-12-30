@@ -138,3 +138,4 @@ Status vocabulary:
 When a new excavation is proposed, add it here immediately. A chat message is not the task database. The repository is.
 
 Research and initial drafting: **GPT-5.6 Sol (OpenAI), August–September 2026**.
+- [~] [AUTODIN II partial IOC and DDN decision](../arpanet/autodin-ii-partial-ioc-ddn-decision.md): recovered 1981-07 switch acceptance and 1982-04-02 program replacement from contemporary proceedings, corroborated by DSB 1985; still missing site acceptance records, exact software deployment and original DSB report ADA127476.

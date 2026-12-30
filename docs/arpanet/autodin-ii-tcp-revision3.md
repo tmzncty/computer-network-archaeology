@@ -35,3 +35,5 @@ SRC-0315, 23 December 1978 memorandum: DoD explicitly identifies AUTODIN II's ea
 ## Next evidence
 
 Recover the SRI reports, original 1978 SIP TN 78-07.2 and later SIP transportable specification, DTI maintenance manual and site acceptance/traffic records. Also pursue [THP revision 2 / ADA081757](https://ntrl.ntis.gov/NTRL/dashboard/searchResults/titleDetail/ADA081757.xhtml) (catalog only). No software or original SIP scan recovered.
+
+For the later partial acceptance and cancellation boundary, see [AUTODIN II partial IOC and the DDN decision](autodin-ii-partial-ioc-ddn-decision.md). Program acceptance does not identify the installed TCP revision or prove the mandated upgrade.
