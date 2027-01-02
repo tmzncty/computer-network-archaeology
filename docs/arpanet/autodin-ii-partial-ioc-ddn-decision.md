@@ -30,4 +30,6 @@ The 1985 institutional account confirms that AUTODIN II had limited operating st
 
 ## Follow-up
 
+The [MILNET staged split study](milnet-administrative-logical-physical-split.md) separately documents the administrative, logical and physical partition of the existing ARPANET.
+
 Obtain ADA127476 original report, signed April directive, site acceptance and terminal-controller records; investigate deployment-specific software and migration evidence separately. No document mirrors or binaries added.
