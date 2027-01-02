@@ -27,7 +27,9 @@ The 2026-09-08 BBN 1822/IMPSYS batch creates no new artifact and attaches eviden
 
 - `ART-0259..0260` — AUTODIN II network program and DDN replacement program (flat ledger).
 
-**Next unreserved artifact ID: `ART-0261`**, subject to merge-time verification.
+- `ART-0261` — MILNET staged partition (flat ledger).
+
+**Next unreserved artifact ID: `ART-0262`**, subject to merge-time verification.
 
 ### Sources
 
@@ -55,7 +57,9 @@ The kernel, RFC, veth and userspace ranges above are incorporated together. The 
 
 - `SRC-0318..0321` — Walker 1982 proceedings, DSB 1985 report, 1982 DSB report catalog lead and RFC 942 (flat ledger).
 
-**Next unreserved source ID: `SRC-0322`**, subject to merge-time union verification.
+- `SRC-0322..0324` — DDN Newsletter 26, UPI same-day dispatch, and NIC 50003 brochure (flat ledger).
+
+**Next unreserved source ID: `SRC-0325`**, subject to merge-time union verification.
 
 ### Lineages
 
@@ -76,7 +80,9 @@ The 2026-09-08 BBN 1822/IMPSYS batch creates no lineage edge because co-publicat
 
 - `LIN-0208..0209` — AUTODIN II program replacement and DDN architectural ancestry (flat ledger).
 
-**Next unreserved lineage ID: `LIN-0210`**, subject to merge-time verification.
+- `LIN-0210` — pre-partition ARPANET split into MILNET and continuing research ARPANET (flat ledger).
+
+**Next unreserved lineage ID: `LIN-0211`**, subject to merge-time verification.
 
 ## Persistent task authority
 
